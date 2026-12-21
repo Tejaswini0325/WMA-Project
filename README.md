@@ -1,5 +1,5 @@
 # WMA-Project
-VLSI Hub
+VLStudyIt
 
 ## Course
 Web and Mobile Applications
@@ -11,7 +11,7 @@ Electronics and Communication Engineering
 Tejaswini Deevi - 25WH1A0433
 
 ## Project Description
-VLSI Hub is an interactive learning platform designed to help engineering students explore Digital Electronics, Verilog HDL, CMOS Technology, and VLSI fundamentals. It provides structured learning resources and practical insights into semiconductor design through a responsive web and mobile application.
+VLStudyIt is a guided learning and roadmap platform designed to help engineering students explore VLSI and semiconductor technology. It provides structured learning paths, essential subject information, trusted external learning resources such as NPTEL courses and recognized certifications, and interactive prerequisite quizzes to assess students' foundational knowledge.
 
 ## Technologies Used
 HTML, CSS, JavaScript, Bootstrap, Node.js, JSON, SQLite, Flutter, Git, GitHub
